@@ -1,0 +1,13 @@
+package StringProblems;
+
+public class Convertnumtostring {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int a=12345;
+		String s=String.valueOf(a);
+		System.out.println(a);
+
+	}
+
+}
